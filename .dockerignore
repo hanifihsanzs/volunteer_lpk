@@ -1,0 +1,10 @@
+.git
+.vscode
+.env
+.env.*
+config/database.php
+koneksi_test.php
+screenshots/
+*.backup
+*.dump
+*.zip

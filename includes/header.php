@@ -5,7 +5,9 @@ $page_title = $page_title ?? "Dashboard";
 $page_description = $page_description ?? "Sistem Informasi Volunteer LPK";
 $active_menu = $active_menu ?? "dashboard";
 
-$base_url = "/volunteer_lpk";
+$base_url = getenv("RAILWAY_ENVIRONMENT")
+    ? ""
+    : "/volunteer_lpk";
 
 date_default_timezone_set("Asia/Jakarta");
 
