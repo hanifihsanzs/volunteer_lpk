@@ -1,0 +1,34 @@
+
+# Konfigurasi database lokal
+/config/database.php
+
+# File pengujian koneksi
+/koneksi_test.php
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Database dan backup
+*.sql
+!/database/volunteer_lpk.sql
+*.dump
+*.backup
+*.bak
+
+# Log files
+*.log
+
+# Editor
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.zip
