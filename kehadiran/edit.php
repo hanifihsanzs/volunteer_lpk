@@ -1,6 +1,7 @@
 
 <?php
-require_once "../config/database.php";
+ob_start();
+require_once __DIR__ . "/../config/database.php";
 
 $id_kegiatan = $_GET['id_kegiatan'] ?? '';
 $id_anak = $_GET['id_anak'] ?? '';
