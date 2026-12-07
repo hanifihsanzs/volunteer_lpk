@@ -75,11 +75,23 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             ]);
 
             if ($stmt->rowCount() === 0) {
-                header("Location: index.php?status=gagal");
-                exit;
-            }
+             if (!headers_sent()) {
+              header("Location: index.php?status=gagal");
+             } else {
+                echo '<script>
+                    window.location.replace("index.php?status=gagal");
+                </script>';
+             }
+             exit;
+}
 
-            header("Location: index.php?status=edit");
+            if (!headers_sent()) {
+             header("Location: index.php?status=edit");
+             } else {
+              echo '<script>
+                 window.location.replace("index.php?status=edit");
+              </script>';
+            }
             exit;
 
         } catch (PDOException $e) {
