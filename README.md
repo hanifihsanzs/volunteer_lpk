@@ -16,12 +16,11 @@ PostgreSQL sebagai Database Management System.
 
 - Mata Kuliah: Basis Data
 - Tugas: Proyek Basis Data Fase 4
-- Kelompok: [Nomor Kelompok]
-- Kelas: [Kelas]
+- Kelas: Paralel 3
 - Anggota:
-  1. [Nama Anggota 1]
-  2. [Nama Anggota 2]
-  3. [Nama Anggota 3]
+  1. Muhammad Hanif Ihsan - M0403251014
+  2. Chalisa Zahra Harahap - M0403251076
+  3. Peby Asyariah Chaidir - M0403251129
 
 ## Preview Website
 
