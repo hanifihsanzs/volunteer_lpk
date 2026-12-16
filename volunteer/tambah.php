@@ -90,7 +90,111 @@ $esc = static fn($value) => htmlspecialchars((string)$value, ENT_QUOTES | ENT_SU
                 <input id="nim" class="form-control" value="<?= $esc($data['nim']) ?>" name="nim" maxlength="15" placeholder="Contoh: M0403251001" required>
                 <small class="text-muted">Jika NIM sudah terdaftar, sistem memakai nama, kontak, dan angkatan dari data mahasiswa yang tersimpan.</small>
             </div>
+                     <div class="mb-3">
+                <label for="nama" class="form-label">
+                    Nama Mahasiswa
+                </label>
+
+                <input id="nama"
+                       type="text"
+                       name="nama"
+                       class="form-control"
+                       maxlength="100"
+                       value="<?= $esc($data['nama']) ?>"
+                       required>
+            </div>
+
             <div class="mb-3">
-                <label for="nama" class="form-label">Nama Mahasiswa</label>
-                <input id="nama" name="nama" class="form-control" maxlength="100"
-                       value="<?= $esc($data['nama']) ?>" required>
+                <label for="kontak" class="form-label">
+                    Kontak
+                </label>
+
+                <input id="kontak"
+                       type="tel"
+                       name="kontak"
+                       class="form-control"
+                       maxlength="15"
+                       value="<?= $esc($data['kontak']) ?>">
+            </div>
+
+            <div class="mb-3">
+                <label for="angkatan" class="form-label">
+                    Angkatan
+                </label>
+
+                <input id="angkatan"
+                       type="number"
+                       name="angkatan"
+                       class="form-control"
+                       min="2000"
+                       max="2100"
+                       placeholder="Contoh: 2025"
+                       value="<?= $esc($data['angkatan']) ?>">
+            </div>
+
+            <div class="mb-3">
+                <label for="tanggal" class="form-label">
+                    Tanggal Daftar
+                </label>
+
+                <input id="tanggal"
+                       type="date"
+                       name="tanggal_daftar"
+                       class="form-control"
+                       value="<?= $esc($data['tanggal_daftar']) ?>"
+                       required>
+            </div>
+
+            <div class="mb-3">
+                <label for="status" class="form-label">
+                    Status Volunteer
+                </label>
+
+                <select id="status"
+                        name="status_volunteer"
+                        class="form-select"
+                        required>
+
+                    <option value="Aktif"
+                        <?= $data['status_volunteer'] === 'Aktif'
+                            ? 'selected' : '' ?>>
+                        Aktif
+                    </option>
+
+                    <option value="Nonaktif"
+                        <?= $data['status_volunteer'] === 'Nonaktif'
+                            ? 'selected' : '' ?>>
+                        Nonaktif
+                    </option>
+
+                </select>
+            </div>
+
+            <!-- Tombol Simpan dan Kembali -->
+
+            <div class="mt-4 d-flex gap-2">
+
+                <button type="submit"
+                        class="btn btn-success">
+
+                    Simpan Data
+
+                </button>
+
+                <a href="index.php"
+                   class="btn btn-secondary">
+
+                    Kembali
+
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
